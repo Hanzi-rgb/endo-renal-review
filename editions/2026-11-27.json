@@ -1,0 +1,29 @@
+{
+  "date": "2026-11-27",
+  "number": "No. 01",
+  "featured": "empa-kidney",
+  "articles": [
+    {
+      "id": "empa-kidney",
+      "title": "Empagliflozin in chronic kidney disease",
+      "specialty": "nephrology",
+      "type": "research",
+      "summary": "EMPA-KIDNEY studied kidney disease progression and cardiovascular death in a broad CKD population, including adults without diabetes.",
+      "sections": {
+        "physiology": "SGLT2 reabsorbs filtered glucose and sodium in the proximal tubule. Sodium delivery downstream helps regulate glomerular filtration through tubuloglomerular feedback.",
+        "pathophysiology": "Chronic kidney disease can progress through several mechanisms, including glomerular haemodynamic stress. Diabetes is one of several underlying causes.",
+        "problem": "Patients with progressive CKD need therapies with outcome evidence across a range of kidney function and diabetes status.",
+        "question": "Does empagliflozin reduce kidney disease progression or cardiovascular death in adults with CKD at risk of progression?",
+        "methods": "This double-blind, randomised trial assigned 6,609 participants to empagliflozin 10 mg daily or placebo. Eligibility depended on eGFR and, at higher eligible eGFR values, urinary albumin-to-creatinine ratio.",
+        "findings": "Over a median two years, the primary outcome of kidney disease progression or cardiovascular death occurred in 13.1% of the empagliflozin group and 16.9% of the placebo group (hazard ratio 0.72, 95% CI 0.64–0.82).",
+        "appraisal": "The overall estimate represents a composite outcome in the enrolled population. For individual CKD causes and lower-risk subgroups, consult the trial’s eligibility and subgroup results before extrapolating.",
+        "implications": "Diabetes status alone should not determine whether the findings are relevant. Use current prescribing guidance and the patient’s clinical context to assess eligibility and monitoring.",
+        "takeaways": ["Review the trial’s eGFR and albuminuria entry criteria.", "Discuss the composite endpoint and expected monitoring when interpreting the results."]
+      },
+      "southAfrica": "Check local formulary indications and continuity of supply. Arrange monitoring and counselling using the patient’s usual care pathway.",
+      "references": [
+        { "citation": "The EMPA-KIDNEY Collaborative Group. Empagliflozin in Patients with Chronic Kidney Disease. N Engl J Med. 2023;388:117–127.", "doi": "10.1056/NEJMoa2204233" }
+      ]
+    }
+  ]
+}

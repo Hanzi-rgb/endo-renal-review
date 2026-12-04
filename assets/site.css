@@ -1,0 +1,119 @@
+@font-face {
+  font-family: "Instrument Serif";
+  src: url("fonts/instrument-serif.ttf") format("truetype");
+  font-display: swap;
+}
+@font-face {
+  font-family: "Instrument Serif";
+  src: url("fonts/instrument-serif-italic.ttf") format("truetype");
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "DM Sans";
+  src: url("fonts/dm-sans.ttf") format("truetype");
+  font-weight: 100 1000;
+  font-display: swap;
+}
+:root {
+  color-scheme: light;
+  --bg: #f7f6ef;
+  --paper: #fffefa;
+  --ink: #172e2b;
+  --muted: #536663;
+  --teal: #08635c;
+  --line: #d9e1d8;
+  --tag: #e4efea;
+  --deep: #103834;
+  --serif: "Instrument Serif", Georgia, serif;
+  --sans: "DM Sans", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) { color-scheme: dark; --bg:#102421; --paper:#162f2a; --ink:#eef3e8; --muted:#b5c7be; --teal:#a0d7c8; --line:#3b544e; --tag:#25463e; }
+}
+:root[data-theme="dark"] { color-scheme: dark; --bg:#102421; --paper:#162f2a; --ink:#eef3e8; --muted:#b5c7be; --teal:#a0d7c8; --line:#3b544e; --tag:#25463e; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.65 var(--sans); }
+a { color: inherit; }
+button, input, select { font: inherit; }
+button, select { cursor: pointer; }
+:focus-visible { outline: 2px solid var(--teal); outline-offset: 4px; }
+.wrap { width: min(1120px, calc(100% - 64px)); margin-inline: auto; }
+.skip { position: fixed; z-index: 2; top: 8px; left: 8px; transform: translateY(-150%); padding: 8px 16px; background: var(--paper); }
+.skip:focus { transform: none; }
+.topline { background: #103834; color: #e8f0e7; }
+.topline .wrap { min-height: 40px; display: flex; align-items: center; justify-content: space-between; gap: 12px; font-size: 10px; letter-spacing: .15em; font-weight: 700; }
+.utilities { display: flex; align-items: center; gap: 18px; }
+.utilities a { text-decoration: none; }
+.utilities button { border: 0; background: transparent; color: inherit; font-size: 18px; padding: 0 4px; }
+.utilities :focus-visible, footer :focus-visible, .hero :focus-visible { outline-color: #e4f1e8; }
+.masthead { text-align: center; padding: 24px 0 22px; }
+.wordmark { font: clamp(37px, 6vw, 68px)/1.05 var(--serif); text-decoration: none; }
+.wordmark i { color: var(--teal); }
+.masthead p { margin: 8px 0 0; color: var(--muted); font-weight: 700; font-size: 10px; letter-spacing: .18em; }
+nav { border-block: 1px solid var(--line); background: var(--paper); }
+.nav-inner { display: flex; justify-content: center; flex-wrap: wrap; column-gap: clamp(13px, 2.6vw, 34px); }
+.nav-inner a { padding: 12px 0 10px; font-size: 13px; text-decoration: none; color: var(--muted); border-bottom: 2px solid transparent; }
+.nav-inner a:hover, .nav-inner a[aria-current] { color: var(--teal); border-color: var(--teal); }
+main { min-height: 50vh; padding-block: 28px 68px; }
+.issue-line, .section-heading { display: flex; justify-content: space-between; align-items: baseline; gap: 14px; flex-wrap: wrap; }
+.issue-line { margin-bottom: 13px; }
+.eyebrow, .date { font-size: 11px; text-transform: uppercase; letter-spacing: .14em; font-weight: 700; }
+.eyebrow { color: var(--teal); }
+.date, .muted { color: var(--muted); }
+.hero { position: relative; isolation: isolate; display: flex; align-items: center; min-height: 365px; overflow: hidden; background: #103834; color: #fffdf2; }
+.hero::before { content: ""; position: absolute; z-index: -1; inset: 0; background: linear-gradient(90deg,#103834 11%,rgba(16,56,52,.94) 31%,rgba(16,56,52,.3) 71%), url("glomerulus.webp") right center / cover; }
+.hero-copy { max-width: 620px; padding: 40px clamp(25px, 5vw, 64px); }
+.hero .eyebrow { color: #b8ddd0; }
+h1,h2,h3 { margin: 0; font-family: var(--serif); font-weight: 400; line-height: 1.04; }
+h1 { font-size: clamp(45px, 7vw, 74px); }
+.hero h1 { margin-top: 12px; }
+.hero p { max-width: 43ch; margin: 14px 0 22px; color: #e6ede3; }
+.button { display: inline-block; background: var(--teal); color: var(--paper); padding: 9px 16px; text-decoration: none; font-weight: 700; font-size: 13px; }
+.hero .button { background: #f1f2e7; color: #103834; }
+.button:hover { filter: brightness(.9); }
+.section-heading { margin: 32px 0 16px; padding-bottom: 12px; border-bottom: 1px solid var(--line); }
+h2 { font-size: clamp(34px, 5vw, 48px); }
+.text-link { color: var(--teal); text-decoration: none; font-weight: 700; font-size: 13px; }
+.text-link:hover { text-decoration: underline; }
+.cards { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 16px; }
+.card { display: flex; flex-direction: column; align-items: flex-start; min-width: 0; background: var(--paper); border: 1px solid var(--line); padding: 22px; transition: border-color .18s, transform .18s; }
+.card:hover { border-color: var(--teal); transform: translateY(-2px); }
+.tag { background: var(--tag); color: var(--teal); padding: 3px 8px; font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: .09em; }
+.card h3 { font-size: 32px; margin-top: 12px; }
+.card h3 a { text-decoration: none; }
+.card h3 a:hover { text-decoration: underline; }
+.card p { color: var(--muted); margin: 10px 0 18px; }
+.card .date { margin-top: auto; }
+.page-intro { border-bottom: 1px solid var(--line); padding: 12px 0 24px; margin-bottom: 24px; }
+.page-intro p { color: var(--muted); max-width: 65ch; }
+.filters { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 12px; }
+.filters label { flex: 1 1 160px; font-weight: 700; }
+.filters label:first-child { flex: 3 1 240px; }
+.filters input, .filters select { display: block; width: 100%; margin-top: 4px; padding: 10px; color: var(--ink); background: var(--paper); border: 1px solid var(--line); border-radius: 0; }
+.issue { margin-top: 28px; }
+.issue h2 { margin-bottom: 12px; }
+.article { max-width: 760px; margin-inline: auto; }
+.article section { margin: 26px 0; }
+.article h2 { font-size: 34px; }
+.article .text-link { overflow-wrap: anywhere; }
+.article .page-intro h1 { margin-top: 9px; }
+footer { background: #103834; color: #dcece3; }
+.footer-inner { padding-block: 29px; display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.footer-title { font: 30px/1 var(--serif); text-decoration: none; }
+footer p { margin: 6px 0 0; font-size: 13px; max-width: 54ch; }
+@media (max-width: 760px) {
+  .wrap { width: calc(100% - 32px); }
+  .cards { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .nav-inner { column-gap: 16px; }
+}
+@media (max-width: 520px) {
+  .cards, .footer-inner { grid-template-columns: 1fr; }
+  .hero::before { background-image: linear-gradient(90deg,#103834 0%,rgba(16,56,52,.72) 100%), url("glomerulus.webp"); }
+  .hero { min-height: 320px; }
+  .masthead p { font-size: 9px; }
+  .utilities { gap: 9px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition: none !important; }
+}

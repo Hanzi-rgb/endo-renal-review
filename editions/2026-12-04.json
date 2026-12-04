@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-04",
+  "number": "No. 02",
+  "featured": "flow-semaglutide",
+  "articles": [
+    {
+      "id": "flow-semaglutide",
+      "title": "Semaglutide and kidney outcomes",
+      "specialty": "multidisciplinary",
+      "type": "research",
+      "summary": "The FLOW trial examined whether once-weekly semaglutide improves kidney outcomes in adults with type 2 diabetes and chronic kidney disease.",
+      "sections": {
+        "physiology": "Glomeruli filter blood, while the tubules reabsorb nutrients and regulate water and electrolyte balance. The incretin GLP-1 supports glucose-dependent insulin secretion.",
+        "pathophysiology": "Chronic hyperglycaemia and haemodynamic stress can contribute to glomerular injury, albuminuria and declining kidney function in type 2 diabetes.",
+        "problem": "Adults with type 2 diabetes and CKD remain at risk of kidney failure and cardiovascular death despite existing therapies.",
+        "question": "Does once-weekly subcutaneous semaglutide lower the risk of major kidney disease events compared with placebo in adults with type 2 diabetes and albuminuric CKD?",
+        "methods": "FLOW was a randomised, double-blind, placebo-controlled trial involving 3,533 participants. It compared semaglutide 1 mg weekly with placebo. The primary composite included kidney failure, a sustained decline in eGFR of at least 50%, or death from kidney-related or cardiovascular causes.",
+        "findings": "Over a median 3.4 years of follow-up, the primary outcome occurred in 331 participants assigned semaglutide and 410 assigned placebo (hazard ratio 0.76, 95% CI 0.66–0.88).",
+        "appraisal": "The trial stopped early after a prespecified interim analysis. The composite includes cardiovascular death, so the overall hazard ratio should be interpreted as a composite effect. Applicability outside the trial’s diabetes and albuminuric CKD population is uncertain.",
+        "implications": "The findings support considering kidney outcomes when selecting a GLP-1 receptor agonist for eligible patients. Treatment choice still depends on existing therapy, contraindications, tolerability and access.",
+        "takeaways": ["Check whether the patient resembles the population enrolled in FLOW.", "Explain what the composite outcome included when discussing the effect size."]
+      },
+      "southAfrica": "Before applying these findings, check current public-sector formulary criteria or private-sector funding, and whether follow-up and treatment can be sustained locally.",
+      "references": [
+        { "citation": "Perkovic V, et al. Effects of Semaglutide on Chronic Kidney Disease in Patients with Type 2 Diabetes. N Engl J Med. 2024;391:109–121.", "doi": "10.1056/NEJMoa2403347" }
+      ]
+    },
+    {
+      "id": "step-1-semaglutide",
+      "title": "Semaglutide for chronic weight management",
+      "specialty": "endocrinology",
+      "type": "research",
+      "summary": "STEP 1 measured weight change with weekly semaglutide plus lifestyle intervention in adults with overweight or obesity without diabetes.",
+      "sections": {
+        "physiology": "Central appetite pathways respond to nutrient and gut hormone signals, including GLP-1. These pathways help regulate satiety and food intake.",
+        "pathophysiology": "Body-weight regulation involves interacting biological, environmental and social factors. Compensatory responses can make weight loss difficult to sustain.",
+        "problem": "Adults with obesity or overweight and weight-related comorbidities may need additional treatment alongside lifestyle support.",
+        "question": "Does once-weekly semaglutide 2.4 mg plus lifestyle intervention reduce body weight more than placebo plus lifestyle intervention over 68 weeks?",
+        "methods": "The randomised, double-blind STEP 1 trial enrolled 1,961 adults without diabetes. Both groups received lifestyle intervention. Co-primary endpoints were percentage weight change and achieving at least 5% weight loss at week 68.",
+        "findings": "Mean weight change at week 68 was −14.9% with semaglutide and −2.4% with placebo. Gastrointestinal adverse events were common and led to more discontinuations in the semaglutide group.",
+        "appraisal": "The study excluded people with diabetes and evaluated the outcomes during the trial treatment period. It does not directly establish weight maintenance after stopping treatment.",
+        "implications": "Discuss expected benefit, adverse effects and the feasibility of ongoing treatment in the context of individual goals and approved local indications.",
+        "takeaways": ["Interpret the weight change alongside the lifestyle support offered in both groups.", "Discuss gastrointestinal tolerability and long-term access during shared decision-making."]
+      },
+      "references": [
+        { "citation": "Wilding JPH, et al. Once-Weekly Semaglutide in Adults with Overweight or Obesity. N Engl J Med. 2021;384:989–1002.", "doi": "10.1056/NEJMoa2032183" }
+      ]
+    },
+    {
+      "id": "kdigo-2024-ckd",
+      "title": "Classifying and monitoring chronic kidney disease",
+      "specialty": "nephrology",
+      "type": "guideline",
+      "summary": "A practical reading of the KDIGO 2024 guideline on confirming chronicity, classifying CKD and monitoring progression risk.",
+      "sections": {
+        "physiology": "Glomerular filtration removes small solutes from plasma. A healthy filtration barrier limits urinary loss of albumin.",
+        "pathophysiology": "Reduced filtration and increased albumin leakage are distinct signs of kidney dysfunction or damage and carry prognostic information.",
+        "problem": "A single abnormal kidney measurement may reflect acute illness or biological variation. A filtration estimate alone misses the contribution of albuminuria to risk.",
+        "question": "How should clinicians confirm chronic kidney disease and use filtration and albuminuria to guide monitoring?",
+        "methods": "This brief summarises a clinical practice guideline. KDIGO developed recommendations and practice points using evidence reviews and expert work group assessment.",
+        "findings": "KDIGO classifies CKD by cause, GFR category and albuminuria category. Chronicity generally requires evidence of abnormality for at least three months. The guideline advises assessing albuminuria and GFR at least annually in people with CKD, with more frequent assessment when higher risk and clinical decisions warrant it.",
+        "appraisal": "This is guidance drawing on multiple evidence sources. Investigations and follow-up intervals depend on clinical context, local resources and the original recommendation or practice point.",
+        "implications": "Use prior results and repeat assessment where appropriate to establish chronicity, and integrate urinary albumin-to-creatinine ratio into risk assessment where available.",
+        "takeaways": ["Assess cause, filtration and albuminuria together.", "Consider acute or reversible causes before labelling a new abnormality as chronic."]
+      },
+      "southAfrica": "Align testing and referral with local laboratory access and provincial or facility pathways. Incorporate transport and follow-up feasibility when arranging repeat tests.",
+      "references": [
+        { "citation": "KDIGO CKD Work Group. KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease. Kidney Int. 2024;105(4S):S117–S314.", "doi": "10.1016/j.kint.2023.10.018" }
+      ]
+    }
+  ]
+}
